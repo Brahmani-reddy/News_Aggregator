@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>News Aggregator| Latest News</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>News Aggregator 📰</h1>
+        <p>-Your daily dose of information</p>
+    </header>
+
+    <nav class="categories">
+        <button onclick="fetchNews('india')">National</button>
+        <button onclick="fetchNews('world')">International</button>
+        <button onclick="fetchNews('technology')">Technology</button>
+        <button onclick="fetchNews('sports')">Sports</button>
+        <button onclick="fetchNews('business')">Business</button>
+    </nav>
+
+    <section class="search-section">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search news..."
+        >
+
+        <button onclick="searchNews()">Search</button>
+    </section>
+
+    <h2 id="section-title">Latest Indian News</h2>
+
+    <p id="status"></p>
+
+    <main id="news-container" class="news-container">
+    </main>
+
+    <footer>
+        <p>News Aggregator © brahmani_sunkara</p>
+    </footer>
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>
